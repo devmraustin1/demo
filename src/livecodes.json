@@ -1,0 +1,32 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "script",
+  "markup": {
+    "language": "vue-app",
+    "content": "<script setup lang=\"tsx\">\nimport Counter from './Component.vue';\n</script>\n\n<template>\n  <Counter name=\"Vue\" />\n</template>\n"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "vue",
+    "content": "<script setup lang=\"tsx\">\n  import { ref } from 'vue';\n\n  interface Props {\n    name?: string\n  }\n  const props = defineProps<Props>();\n  const count = ref(0);\n  const align = 'center';\n\n  // define inline component\n  function Greeting(props: Props) {\n    return <h1>Hello, { props.name || 'World' }!</h1>\n  }\n</script>\n\n<template>\n  <div class=\"container\">\n    <Greeting :name=\"props.name\" />\n    <img class=\"logo\" alt=\"logo\" src=\"https://livecodes.io/livecodes/assets/templates/vue.svg\" />\n    <p>You clicked {{ count }} times.</p>\n    <button @click=\"count++\">Click me</button>\n  </div>\n</template>\n\n<style scoped>\n  .container,\n  .container button {\n    text-align: v-bind(\"align\");\n    font: 1em sans-serif;\n  }\n  .logo {\n    width: 150px;\n  }\n</style>\n"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "46"
+}
